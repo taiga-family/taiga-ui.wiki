@@ -6,14 +6,14 @@ Extends [[AbstractTuiInteractive]]
 
 # Public API
 
-`readOnly: boolean = false`
+`readOnly`: boolean = false
 
-`pseudoValidation: [[TuiValidation]] | null = null` — forced validation status
+`pseudoValidation`: [[TuiValidation]] | null = null — forced validation status
 
-`get control(): AbstractControl | null` — control behind component
+`get control()`: AbstractControl | null — control behind component
 
-`get validation(): [[TuiValidation]]` — actual validation
+`get validation()`: [[TuiValidation]] — actual validation
 
-`get computedValidation(): [[TuiValidation]]` — validation taking `pseudoValidation` into account
+`get computedValidation()`: [[TuiValidation]] — validation taking `pseudoValidation` into account
 
-`get value(): T` — typed control value
+`get value()`: T — typed control value

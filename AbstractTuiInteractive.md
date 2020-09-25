@@ -38,6 +38,8 @@ An abstract class for creating interactive components
 
 * `focusVisible` = false — keyboard focus state _(managed by implementation)_
 
+* `get id()`: string — id falling back to auto-generated unique string if `nativeId` is not provided
+
 Computed getters taking forced states and disabled state into account:
 
 * `get computedHovered()`: boolean
@@ -50,5 +52,4 @@ Computed getters taking forced states and disabled state into account:
 
 * `get computedFocusVisible()`: boolean
 
-* `get id()`: string — id falling back to auto-generated unique string if `nativeId` is not provided
     

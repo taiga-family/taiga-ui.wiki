@@ -6,9 +6,13 @@ Extends [[AbstractTuiInteractive]]
 
 # Public API
 
+## Inputs
+
 `readOnly`: boolean = false
 
 `pseudoValidation`: [[TuiValidation]] | null = null — forced validation status
+
+## Public properties
 
 `get control()`: AbstractControl | null — control behind component
 

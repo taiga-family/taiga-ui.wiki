@@ -3,6 +3,24 @@
 Memoization decorator that can be used on getters and pure methods to
 eliminate unnecessary calculations
 
+### Usage
+
+```ts
+@tuiPure
+get lazy(): T {
+    return computeT(this.value); // <-- calculates and remembers it after requested for the first time
+}
+
+get filtered(): G[] {
+    return this.filter(this.value);
+}
+
+@tuiPure
+private filter(value: G[]): G[] { // <-- does not recalculate unless value has changed
+    return value.filter(pureCondition);
+}
+```
+
 ## tuiDefaultProp
 
 A decorator for @Input to not allow `undefined` values to go through.

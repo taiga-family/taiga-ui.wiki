@@ -1,5 +1,3 @@
-# TuiDialogHostComponent
-
 This is a host component for displaying modal dialogs.
 
 Dialog base component is provided with TUI_DIALOG token.

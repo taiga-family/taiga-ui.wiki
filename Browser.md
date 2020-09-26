@@ -13,6 +13,6 @@ The following functions are available:
 import {isIE} from '@taiga-ui/cdk';
 
 // ...
-    areThereProblems = isIE();
+areThereProblems = isIE();
 // ...
 ```

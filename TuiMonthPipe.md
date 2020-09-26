@@ -1,0 +1,1 @@
+Converts number of month (starting from 0) to a localized string based on [[TUI_MONTHS]] token.

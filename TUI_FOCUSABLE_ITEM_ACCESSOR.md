@@ -1,0 +1,1 @@
+All Taiga UI components that can be focused provide this token so you can inject them into your directives that work with focus.

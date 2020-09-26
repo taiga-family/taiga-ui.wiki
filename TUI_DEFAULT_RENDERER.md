@@ -1,0 +1,1 @@
+Inject this token if you need access to `Renderer` inside a singleton service.

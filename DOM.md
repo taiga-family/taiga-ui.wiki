@@ -13,3 +13,13 @@ A set of tools for easy DOM manipulations
 [getScrollableParent](https://github.com/TinkoffCreditSystems/taiga-ui/blob/main/projects/cdk/utils/dom/get-scrollable-parent.ts) — get the closest parent element with scroll
 
 [isElementAtPoint](https://github.com/TinkoffCreditSystems/taiga-ui/blob/main/projects/cdk/utils/dom/get-scrollable-parent.ts) — checks the point to be inside an element
+
+### How to use
+
+```
+import {isElementAtPoint} from '@taiga-ui/cdk';
+
+// ...
+isAtPoint = isElementAtPoint(element, point.x, point.y)
+// ...
+```

@@ -1,0 +1,1 @@
+Provide an array of 12 strings for localized names for months to be used in [[TuiMonthPipe]]

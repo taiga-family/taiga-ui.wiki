@@ -62,7 +62,6 @@ applications and libraries just for the helpful abstractions it provides.
 ## Tokens
 
 * [[TUI_DEFAULT_RENDERER]]
-* [[TUI_DIALOG]]
 * [[TUI_DIALOGS]]
 * [[TUI_FOCUSABLE_ITEM_ACCESSOR]]
 * [[TUI_IS_ANDROID]]

@@ -10,7 +10,7 @@ A set of tools for easy DOM manipulations
 
 [getDocumentOrShadowRoot](https://github.com/TinkoffCreditSystems/taiga-ui/blob/main/projects/cdk/utils/dom/get-document-or-shadow-root.ts) — returns node's shadowRoot if there is. Otherwise returns `Document` object
 
-[getScrollableParent](https://github.com/TinkoffCreditSystems/taiga-ui/blob/main/projects/cdk/utils/dom/get-scrollable-parent.ts) — get the closest parent element with scroll
+[getScrollParent](https://github.com/TinkoffCreditSystems/taiga-ui/blob/main/projects/cdk/utils/dom/get-scrollable-parent.ts) — get the closest parent element with scroll
 
 [isElementAtPoint](https://github.com/TinkoffCreditSystems/taiga-ui/blob/main/projects/cdk/utils/dom/get-scrollable-parent.ts) — checks the point to be inside an element
 

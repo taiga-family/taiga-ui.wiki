@@ -1,9 +1,13 @@
-**Taiga UI** by Tinkoff is fully-treeshakable Angular UI Kit consisting of multiple base libraries and several add-ons.
+# @taiga-ui/cdk
 
-It is based on [ng-polymorpheus](https://github.com/TinkoffCreditSystems/ng-polymorpheus) dynamic content approach and uses [Web APIs for Angular](https://github.com/ng-web-apis) for required browser APIs.
+> If you want to use components, see our [Getting started](https://taiga-ui.dev/getting-started) page
 
-Here you can find documentation on components, directives and other helpful things present in these packages.
+CDK is the lowest level of fundamentals powering Taiga UI. At this point it is still design agnostic and you can use it for your applications and libraries just for the helpful abstractions it provides.
 
-## Quick links
+1. Install it
 
--   [CDK Documentation](https://github.com/TinkoffCreditSystems/taiga-ui/wiki/CDK)
+```
+npm i @taiga-ui/cdk
+```
+
+2. Learn more about its entities in [CDK Documentation](https://github.com/TinkoffCreditSystems/taiga-ui/wiki/CDK)

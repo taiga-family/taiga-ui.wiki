@@ -76,9 +76,9 @@ applications and libraries just for the helpful abstractions it provides.
 * [[Browser]]
 * [[DOM]]
 * [[Focus]]
-* [[Format]]
-* [[Math]]
-* [[Miscellaneous]]
+* [Format](https://taiga-ui.dev/format)
+* [Math](https://taiga-ui.dev/math)
+* [Miscellaneous](https://taiga-ui.dev/miscellaneous)
 
 ## TypeScript
 

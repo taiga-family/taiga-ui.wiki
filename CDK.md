@@ -17,13 +17,13 @@ applications and libraries just for the helpful abstractions it provides.
 
 ## Directives
 
-* [[TuiActiveZoneDirective]]
-* [[TuiAutoFocusDirective]]
+* [TuiActiveZoneDirective](https://taiga-ui.dev/tui-active-zone)
+* [TuiAutoFocusDirective](https://taiga-ui.dev/tui-auto-focus)
 * [[TuiAutofilledDirective]]
 * [[TuiCheckedDirective]]
 * [[TuiDragDirective]]
 * [[TuiDroppableDirective]]
-* [[TuiElementDirective]]
+* [TuiElementDirective](https://taiga-ui.dev/tui-element)
 * [[TuiFocusTrapDirective]]
 * [[TuiFocusVisibleDirective]]
 * [[TuiFocusableDirective]]
@@ -31,8 +31,8 @@ applications and libraries just for the helpful abstractions it provides.
 * [[TuiHighDpiDirective]]
 * [[TuiHoveredDirective]]
 * [[TuiInputModeDirective]]
-* [[TuiLetDirective]]
-* [[TuiMediaDirective]]
+* [TuiLetDirective](https://taiga-ui.dev/tui-let)
+* [TuiMediaDirective](https://taiga-ui.dev/tui-media)
 * [[TuiObscuredDirective]]
 * [[TuiOverscrollDirective]]
 * [[TuiPressedDirective]]

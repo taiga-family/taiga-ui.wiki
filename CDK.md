@@ -45,7 +45,6 @@ applications and libraries just for the helpful abstractions it provides.
 
 * [[TuiFilterPipe]]
 * [[TuiMapperPipe]]
-* [[TuiMonthPipe]]
 
 ## Services
 

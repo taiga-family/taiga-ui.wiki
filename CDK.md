@@ -67,7 +67,6 @@ applications and libraries just for the helpful abstractions it provides.
 * [[TUI_IS_IOS]]
 * [[TUI_IS_MOBILE]]
 * [[TUI_MONTHS]]
-* [[TUI_SANITIZER]]
 
 ## Utilities
 
